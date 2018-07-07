@@ -1,3 +1,3 @@
 Welcome to the code-notes wiki!
-[concurrency]
-[Concurency](Concurency)
+ 
+[Concurrency](https://github.com/andypaul65/code-notes/wiki/Concurrency)
